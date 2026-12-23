@@ -1,0 +1,16 @@
+{
+  "variant": "seq",
+  "width": 32,
+  "depth": 3,
+  "bases": 8,
+  "history": 100,
+  "experts": 1,
+  "tasks": [
+    "click",
+    "follow",
+    "like",
+    "comment",
+    "forward",
+    "long_view"
+  ]
+}

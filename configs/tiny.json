@@ -1,0 +1,12 @@
+{
+  "variant": "ui",
+  "width": 16,
+  "depth": 2,
+  "bases": 4,
+  "history": 8,
+  "experts": 1,
+  "tasks": [
+    "click",
+    "like"
+  ]
+}

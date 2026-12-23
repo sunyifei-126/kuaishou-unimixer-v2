@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kuaishou-unimixer-v2"
+version = "0.1.0"
+description = "UniMixer-V2 in PyTorch for multi-task recommendation, sequence ranking and shared user computation across candidates"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.4", "numpy>=1.26"]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["ranking", "recommendation", "unimixer", "pytorch"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2612.34300"
+
+[project.scripts]
+unimixer = "unimixer.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.9", "build>=1", "setuptools>=77"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 96
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]

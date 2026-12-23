@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite the UniMixer-V2 paper when using the model."
+title: "UniMixer-V2 in PyTorch"
+type: software
+version: "0.1.0"
+license: MIT
+authors:
+  - name: "UniMixer-V2 project contributors"
+preferred-citation:
+  type: article
+  title: "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders"
+  journal: "arXiv"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.34300"
+  authors:
+    - family-names: "Ha"
+      given-names: "Mingming"
+    - family-names: "Feng"
+      given-names: "Jianxi"
+    - family-names: "Chen"
+      given-names: "Linxun"
+    - family-names: "Liang"
+      given-names: "Lei"
+    - family-names: "Wang"
+      given-names: "Guanchen"
+    - family-names: "Liu"
+      given-names: "Zhaojie"
+    - family-names: "Ye"
+      given-names: "BaoLin"
+    - family-names: "Liang"
+      given-names: "Xiao"
+    - family-names: "Niu"
+      given-names: "Yanan"
+    - family-names: "Li"
+      given-names: "Han"
+    - family-names: "Ou"
+      given-names: "Wenwu"
